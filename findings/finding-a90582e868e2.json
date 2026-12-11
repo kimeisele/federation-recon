@@ -1,0 +1,9 @@
+{
+  "finding_id": "finding-a90582e868e2",
+  "lifecycle_state": "observed",
+  "statement": "Node kimeisele/steward-protocol is OK — descriptor present, role=agent_federation_descriptor, tier=none, charter=false, last commit 2026-12-05T21:40:51Z",
+  "evidence_refs": ["ev-1dfeebeb7b06", "ev-45619faee2a1", "ev-e6668fa87720", "ev-badc5004b058", "ev-c3591c2aa95b"],
+  "domain": "node_census",
+  "severity": "info",
+  "created_at": "2026-12-11T15:39:23Z"
+}
